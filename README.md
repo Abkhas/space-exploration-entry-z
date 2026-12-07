@@ -35,6 +35,11 @@ only while ARGENT's light hits it (DAYS 3–1): arrive inside the window and
 the gardener joins the crew (OXYGEN +10, CREW 4/6 → 5/6). Arrive on DAY 0
 and the garden is dark.
 
+No route reaches all 24 sites: the most any win path scores is 21/24
+(double-tow). TALLOW's 3 sites are never reachable on a win path — the
+TALLOW road reaches TALLOW but skips the garden, and the garden road
+skips TALLOW.
+
 ## Source layout
 
 - `game/src/state.js` — route math: legs, scan, EVA cut, tow/cut/anchor/
